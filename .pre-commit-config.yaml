@@ -1,0 +1,14 @@
+# Mirrors the repository's own gate: .github/workflows/ci.yml runs ruff pinned to 0.17.0
+# (lint job, "Pin ruff so a new release with new rules can't turn CI red without a code
+# change"). Keep the rev here equal to that pin so the pre-commit.ci app and CI cannot
+# disagree about the rules that apply.
+minimum_pre_commit_version: "3.0.0"
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.0
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+        files: ^(src|tests)/
+      - id: ruff-format
+        files: ^(src|tests)/

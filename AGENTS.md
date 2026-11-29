@@ -16,7 +16,11 @@ The Python import package stays `task_orchestrator` — see `docs/adr/ADR-006-re
 ## Current state
 
 - **31 tools** (30 in `server.py` + `orc_onboarding` in `onboarding.py`), 7 prompts, 6 resources.
-- 270 tests; CI on 3.11/3.12/3.13 (`ruff` + `pytest` + `docs/TOOLS.md --check`).
+- 383 tests passed locally (Python 3.11, 2026-11-29); CI jobs: `lint` (Ruff), `test`
+  (pytest with coverage on Python 3.11/3.12/3.13), `security` (Bandit), `tools-doc`
+  (generated `docs/TOOLS.md` check), and `frontend` (npm lint and build).
+- Coverage: 77% measured locally on Python 3.11 (2026-11-29); CI minimum 70% (raised from 50%),
+  target 70%, owner Claudio, target date 2026-12-15. Recheck in the CI Python matrix.
 - Superfaces: MCP, REST `/api` (user auth + RBAC), React UI (`frontend/`), static site (`site/`).
 - Reference deployment: `orc-serve` under systemd behind nginx at `cfnarede.dev/orc`, UI at
   `/orc/ui`. The database lives there — never sync it between machines.
@@ -64,6 +68,7 @@ the facade; do not import submodules directly from outside the package.
 
 ## Conventions that bite
 
+- **Document language and precedence:** follow [ADR-008](docs/adr/ADR-008-language-and-canonicality.md).
 - **Storage:** one SQLite file. `ORC_DB` (fallback `TASK_ORCHESTRATOR_DB`), default
   `~/.orc/tasks.db`. WAL mode.
 - **Transport default is stdio.** `MCP_TRANSPORT=streamable-http` is what deployments use, not the
@@ -98,6 +103,8 @@ uv sync --extra test --extra ui
 uv run pytest tests/ -q                # full suite
 uv run pytest tests/test_engine.py -q  # one module
 uv run ruff check . && uv run ruff format --check .
+uv run python scripts/generate_tools_doc.py --check  # CI tools-doc job
+(cd frontend && npm ci && npm run lint && npm run build)  # CI frontend job
 ```
 
 - Tests use temporary SQLite databases; never touch a real database.

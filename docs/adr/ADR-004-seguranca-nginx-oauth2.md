@@ -1,4 +1,5 @@
 # ADR-004 — Segurança: nginx (basic auth + TLS) + OAuth2 no serviço
+**English summary (non-authoritative):** Protect the central service with nginx TLS/basic auth at the edge and OAuth2 in the service; the accepted Portuguese decision follows below.
 
 **Data:** 2026-10-14 · **Status:** Aceito · **Decisores:** Claudio, Zero
 

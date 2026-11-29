@@ -10,14 +10,9 @@ Related: `AGENTS.md` (architecture), `docs/specs/` (requirements),
 
 ## Language
 
-| Artifact | Language | Kind |
-|---|---|---|
-| `CHANGELOG.md` | English | rule — it ships to PyPI and is read by international users |
-| `README.md`, `AGENTS.md`, public docs | English | rule |
-| Code, docstrings, comments | English | rule |
-| `docs/specs/*.md` (requirements, EARS) | PT-BR | rule — internal, read by Claudio |
-| Commit messages | PT-BR subject and body | practice |
-| Board items and notes | PT-BR | practice |
+See [ADR-008](adr/ADR-008-language-and-canonicality.md) for the authoritative language,
+canonicality, translation and precedence policy. Commit messages and board items remain a
+PT-BR practice, not a normative-document exception.
 
 ## CHANGELOG
 
