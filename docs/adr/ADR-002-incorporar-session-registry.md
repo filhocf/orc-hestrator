@@ -1,4 +1,5 @@
 # ADR-002 — Incorporar o session-registry como sub-domínio do task-orch
+**English summary (non-authoritative):** Integrate agent presence and work-item/resource claims into the central service; the accepted Portuguese decision follows below.
 
 **Data:** 2026-10-14 · **Status:** Aceito · **Decisores:** Claudio, Zero
 

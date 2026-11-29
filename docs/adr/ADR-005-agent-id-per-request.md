@@ -1,4 +1,5 @@
 # ADR-005 — Identidade de agente (`agent_id`) resolvida por requisição
+**English summary (non-authoritative):** Resolve agent identity for each request rather than from a shared global identity; the accepted Portuguese decision follows below.
 
 **Data:** 2026-10-14 · **Status:** Aceito · **Decisores:** Claudio, Zero
 **Correlato:** memory-service RFC #1285 (mesma decisão, já provada lá)

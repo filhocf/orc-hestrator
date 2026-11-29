@@ -19,11 +19,11 @@ accepted decision would make it unclear which text was actually approved.
   does not retroactively approve or translate them.
 - Portuguese is permitted in `docs/_fork/**` and working notes as non-normative working history.
   These records cannot override a canonical requirement or an accepted decision.
-- Accepted ADR-001–005 remain unchanged in this round. Their Portuguese accepted text is the
-  authoritative decision. A future change may add a one-line English summary at the top of each
-  with a pointer to the original text; any full English translation must link to the source ADR
-  and identify itself as traceable, not a replacement. A substantive change requires a new ADR,
-  not a rewrite of an accepted one.
+- Accepted ADR-001–005 retain their Portuguese accepted text as the authoritative decision. Each
+  has a one-line English summary at the top pointing to the original text below; the summary is
+  traceable, not a replacement. Any full English translation must link to the source ADR and
+  identify itself as traceable, not a replacement. A substantive change requires a new ADR, not
+  a rewrite of an accepted one.
 - `.specs/STATE.md` and `.specs/PRD.md` remain Portuguese working records for the proposed
   Orc-001 evolution until approval. They are not the canonical product PRD or approved product
   requirements. Promotion to a canonical artifact requires review, approval, and an English
@@ -50,8 +50,7 @@ accepted decision would make it unclear which text was actually approved.
 - Historical decisions remain auditable; future translations carry explicit provenance rather
   than silently replacing approved text.
 - Older specs and the proposed evolution still need reviewed, traceable translation before
-  promotion. English summaries of ADR-001–005 are deferred because those files are outside the
-  scope of this governance change.
+  promotion. The English summaries of ADR-001–005 do not modify the accepted Portuguese text.
 - CI coverage was 50% before this decision. The Python 3.11 local measurement on 2026-11-29 is
   77% (383 tests), so the CI minimum is raised to the 70% target without excluding code. Claudio
   owns the target, due 2026-12-15; the Python 3.11/3.12/3.13 CI matrix must confirm it.

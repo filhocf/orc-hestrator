@@ -1,4 +1,5 @@
 # ADR-003 — Fonte única (Etapa 1) → híbrido (Etapa 2) por etapas; sem delta-sync
+**English summary (non-authoritative):** Start with one central source of truth; consider a hybrid offline model only if needed, without delta-sync; the accepted Portuguese decision follows below.
 
 **Data:** 2026-10-14 · **Status:** Aceito · **Decisores:** Claudio, Zero
 

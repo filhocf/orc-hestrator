@@ -1,4 +1,5 @@
 # ADR-001 — Serviço central na VPS (fonte única) em vez de banco local + sync
+**English summary (non-authoritative):** Run a single central VPS service instead of syncing local SQLite databases; the accepted Portuguese decision follows below.
 
 **Data:** 2026-10-14 · **Status:** Aceito · **Decisores:** Claudio (owner), Zero (agente)
 
