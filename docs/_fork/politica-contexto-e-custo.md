@@ -16,7 +16,7 @@ sessões (99 chamadas):
 | grandeza | medido | observação |
 |---|---|---|
 | divisor `content` (só texto) | **2,0–2,06** chars/token | mediana das 3 sessões |
-| divisor `content + tool_calls` | **2,5** chars/token | erro absoluto médio 4,5–6,3% |
+| divisor `content + tool_calls` | **2,5** chars/token | erro 4,5–6,3% em sessão com ferramenta; até +33% em sessão só de código/texto (conservador) |
 | régua antiga `chars/3.5` | **subestima 41–43%** | mediana por chamada |
 | overhead fixo (system prompt + schemas) | **16,6k** (CLI, 1 chamada), **17,9k** e **22,1k** (subagentes) | medido por diferença |
 | último turno da sessão S1 | hook 37.799 t × real **74.616 t** | fator 2,0 |
@@ -24,7 +24,10 @@ sessões (99 chamadas):
 
 Consequências:
 
-1. A régua é `(Σ LENGTH(content) + Σ LENGTH(tool_calls)) / 2,5 + overhead`.
+1. A régua é `(Σ LENGTH(api_content) + Σ LENGTH(tool_calls)) / 2,5 + overhead`.
+   Um divisor por tipo de mensagem (tool/2,0 + texto/3,1) foi testado e erra
+   mais (14–23%) que o divisor único — por isso o único. Ele é conservador:
+   nunca subestima; superestima onde o texto é código/inglês.
 2. `tool_calls` pesa: ignorá-lo (como o hook antigo fazia) derruba a estimativa.
 3. O overhead não é desprezível: em turno curto ele é 60–90% do payload.
 4. Mensagens compactadas (`active=0`) ficam fora da conta — como ficam fora do
