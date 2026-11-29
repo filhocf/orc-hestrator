@@ -35,3 +35,15 @@ Sessão de definição do modelo de trabalho, não de implementação no Orc.
 2. Definir piloto de três frentes (DAIA, Orc, MMS/estudo) com métrica de trocas de contexto.
 3. Higiene do board do Orc antes de torná-lo centro do portfólio.
 4. Decidir destino do domínio `plane.cfnarede.dev` (restaurar Plane ou reapontar).
+
+## Atualização — verificação do Orca e revisão
+
+- `orca-linux` = CLI 1.4.258 (ELF static-pie): `open`, `serve`, `status`, `diagnostics`,
+  `agent-context`, `reference`, `search`, `account`.
+- `orca-ide` = symlink para launcher bash em `~/.cache/orca/appimage/launcher/`, que
+  executa o binário Electron dentro do AppImage extraído (`resources/bin/orca-ide`).
+- `/usr/bin/orca` = leitor de tela GNOME (pacote Debian, AT-SPI2). Homônimo, não é o Orca
+  agente. Reinstalação desnecessária; app íntegro e apenas fechado.
+- Revisão independente passa a usar Hermes/gpt-5.6-sol ou DSH com modelo LIA. Claude Code
+  e Codex removidos do desenho: proprietários, não instalados, fora do foco OSS.
+- Delegação validada: gpt-5.6-sol executou terminal e devolveu `DELEGACAO_OK` em 5,4 s.
