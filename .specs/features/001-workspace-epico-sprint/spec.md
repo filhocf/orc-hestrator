@@ -57,10 +57,10 @@ vocabulário para que o humano veja onde entrar.
 | Autor da nota | `agent_id` resolvido na requisição | AD-006: `notes` não tem coluna de autor e "autor ≠ revisor" não é verificável | sim (AD-006) |
 | Claim obrigatório | não na v1; lease padrão de 30 min quando houver claim | AD-010: 0 claims e 0 sessões medidos; 30 min = 2× o timeout de heartbeat (300 s) | sim (AD-010) |
 | Aprovação humana | nota com identidade do aprovador e as palavras dele | AD-009: gate aprovado pelo próprio executor não é gate | sim (AD-009) |
-| Teto de WIP | fora desta spec; apenas relatório | PRD §9 questão 2: sem decisão de Claudio, recusar `start` inventaria produto | **não — decisão de Claudio** |
-| Aprovação sem conta | exige usuário autenticado | PRD §9 questão 3: há `users` e RBAC, mas 0 sessões web em uso | **não — decisão de Claudio** |
-| Destino do `plane.cfnarede.dev` | fronteira especificada, integração não exercitada | PRD §9 questão 1: o host serve Docmost, não Plane | **não — decisão de Claudio** |
-| Cancelamento automático de stale | proibido; só triagem com nota | PRD §9 questão 4: `reopen` existe, mas cancelar é irreversível na prática | **não — decisão de Claudio** |
+| Teto de WIP | fora desta spec; apenas relatório | PRD §9 questão 2: sem decisão de Claudio, recusar `start` inventaria produto | **sim — aceito pelo Claudio em 29/nov** |
+| Aprovação sem conta | exige usuário autenticado | PRD §9 questão 3: há `users` e RBAC, mas 0 sessões web em uso | **sim — aceito pelo Claudio em 29/nov** |
+| Destino do `plane.cfnarede.dev` | fronteira especificada, integração não exercitada | PRD §9 questão 1: o host serve Docmost, não Plane | **sim — aceito pelo Claudio em 29/nov** |
+| Cancelamento automático de stale | proibido; só triagem com nota | PRD §9 questão 4: `reopen` existe, mas cancelar é irreversível na prática | **sim — aceito pelo Claudio em 29/nov** |
 
 **Open questions:** nenhuma — as quatro foram decididas pelo Claudio em 29/nov (abaixo).
 
