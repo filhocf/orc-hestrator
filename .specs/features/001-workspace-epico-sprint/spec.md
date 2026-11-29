@@ -62,8 +62,15 @@ vocabulário para que o humano veja onde entrar.
 | Destino do `plane.cfnarede.dev` | fronteira especificada, integração não exercitada | PRD §9 questão 1: o host serve Docmost, não Plane | **não — decisão de Claudio** |
 | Cancelamento automático de stale | proibido; só triagem com nota | PRD §9 questão 4: `reopen` existe, mas cancelar é irreversível na prática | **não — decisão de Claudio** |
 
-**Open questions:** none - as quatro decisões pendentes estão na tabela acima, cada uma com o
-padrão proposto para Claudio confirmar ou corrigir; nada ficou fora do artefato.
+**Open questions:** nenhuma — as quatro foram decididas pelo Claudio em 29/nov (abaixo).
+
+**Decisões (29/nov):**
+
+1. **Teto de WIP:** a v1 **apenas mede e reporta** o WIP; **não recusa** `start`. O teto é informativo.
+2. **Aprovação:** exige **usuário autenticado**, sem caminho alternativo para quem não tem conta.
+3. **Plane:** a integração fica **fora desta spec** enquanto o host servir Docmost; o destino futuro é o
+   Plane modificado (páginas aninhadas) em `plan.daia.dtp`, com migração dos dados do Docmost.
+4. **Stale:** item stale recebe **apenas triagem com nota**, **sem cancelamento automático**.
 
 ---
 
