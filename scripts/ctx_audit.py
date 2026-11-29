@@ -77,7 +77,7 @@ def is_peak(ts: float) -> bool:
 # ------------------------------------------------------------------ divisor
 def _rows(conn, sid):
     return conn.execute(
-        """SELECT id, role, COALESCE(api_content, content), tool_calls, tool_call_id,
+        """SELECT id, role, COALESCE(NULLIF(api_content, ''), content), tool_calls, tool_call_id,
                   tool_name, reasoning_content
            FROM messages WHERE session_id=? AND active=1 ORDER BY id""",
         (sid,),
